@@ -1,0 +1,102 @@
+.container_main {
+    /* background-color: black; */
+    /* min-height: 86vh !important; */
+    min-height: 86vh !important;
+  }
+  .headerImage {
+    max-width: 100%;
+  }
+  
+  .card_top {
+    border-radius: 15px;
+    border: 1px solid #eaeaea;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .height_Card_main {
+    max-height: 13.5rem;
+    min-height: 13.5rem;
+  }
+  .background_main_card {
+    min-height: 19.5rem;
+    position: relative;
+  }
+  .background_main_card_colsix {
+    min-height: 8rem;
+    position: relative;
+  }
+  
+  .background_main_card img,
+  .background_main_card_colsix img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .head_main,
+  .head_main h2,
+  .head_main h3,
+  .head_main h4,
+  .head_main p,
+  .head_main {
+    font-size: 1.25rem !important;
+    font-weight: 700 !important;
+  }
+  .content_main h2,
+  .content_main h3,
+  .content_main h4,
+  .content_main p,
+  span {
+    font-size: 0.93rem;
+  }
+  @media (min-width: 230px) and (max-width: 676px) {
+    .height_Card_main {
+      min-height: auto;
+      max-height: auto;
+    }
+    .background_main_card {
+      min-height: 7rem;
+    }
+    .height_Card_main p {
+      display: none;
+    }
+  
+    .head_main,
+    .head_main h2,
+    .head_main h3,
+    .head_main h4,
+    .head_main p,
+    .head_main {
+      font-size: 14px !important;
+    }
+    .height_Card_main span{
+      font-size: 13px !important;
+    }
+  }
+  .navlinkkk:hover{
+    color: #F9A004 !important;
+  }
+  
+
+/* ── Remove box-shadow from all form controls in Admin forms ── */
+.form-control,
+.form-select,
+.form-control:focus,
+.form-select:focus,
+.form-control:active,
+.form-select:active {
+  box-shadow: none !important;
+}
+
+/* ── Normalize file input height to match other form controls ── */
+input[type="file"].form-control {
+  height: calc(1.5em + 0.75rem + 2px); /* matches Bootstrap's default .form-control height */
+  padding: 0.2rem 0.75rem;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+}

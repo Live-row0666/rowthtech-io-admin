@@ -1,0 +1,20 @@
+.blogHeadSocial {
+  list-style: none;
+  height: 40px;
+}
+
+.blogHeadSocial .img {
+  width: 30px;
+}
+.blogHeadSocial .share{
+  width: 40px;
+}
+.blogHeadSocial img:hover {
+  width: 35px;
+}
+
+.main_lines {
+  cursor: pointer;
+  border-top: 1px solid rgba(34, 23, 99, 0.1);
+  border-bottom: 1px solid rgba(34, 23, 99, 0.1);
+}

@@ -1,0 +1,24 @@
+{
+  "routes": [
+    "/",
+    "/home",
+    "/about",
+    "/services",
+    "/careers",
+    "/blog",
+    "/portfolio",
+    "/mobiledevelopment",
+    "/e-learning-software-development-usa/",
+    "/food",
+    "/cto",
+    "/cookies",
+    "/privacypolicy",
+    "/healthcare-software-development-usa/",
+    "/real-estate-software-development-usa/",
+    "/automotive",
+    "/banking",
+    "/finance",
+    "/cost-estimation",
+    "/redirect"
+  ]
+}

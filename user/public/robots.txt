@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Block system folders
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://www.rowthtech.com/sitemap.xml

@@ -1,0 +1,36 @@
+.animated-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.animated-image::before,
+.animated-image::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, #007bff, transparent);
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.animated-image::before {
+  left: 20%;
+  animation-name: moveTopToBottom;
+}
+
+.animated-image::after {
+  right: 20%;
+  animation-name: moveBottomToTop;
+}
+
+@keyframes moveTopToBottom {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+@keyframes moveBottomToTop {
+  0% { transform: translateY(100%); }
+  100% { transform: translateY(-100%); }
+}

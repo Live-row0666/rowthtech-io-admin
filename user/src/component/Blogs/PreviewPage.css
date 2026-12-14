@@ -1,0 +1,50 @@
+.article-share-wrap-in {
+    padding: 25px 0;
+    text-align: center;
+    border-top: 1px solid rgba(34, 23, 99, 0.1);
+    border-bottom: 1px solid rgba(34, 23, 99, 0.1);
+  }
+  .blogHeadSocial a {
+    width: 40px;
+    height: 40px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 100px;
+    color: #715aff;
+    font-size: 26px;
+  }
+  .page-banner {
+    /* background: linear-gradient(113.67deg, #fe8a01 -20.16%, #785 118.54%); */
+    background-color: #fe8a01;
+    mix-blend-mode: normal;
+    padding: 0 0 32px;
+    color: #fff;
+  }
+  .page-banner .container {
+    padding-top: 180px;
+    /* background: url(https://www.crestechsoftware.com/wp-content/themes/s/assets/brand-art-banner.svg)
+      no-repeat calc(100% - 31px) 120px; */
+  }
+
+  .entry-content i,
+  .entry-content em {
+    font-style: italic;
+  }
+
+  .entry-content [style*="font-style: italic"],
+  .entry-content [style*="font-style:italic"] {
+    font-style: italic !important;
+  }
+
+  .entry-content blockquote {
+    overflow: hidden;
+    padding-right: 1.5em;
+    padding-left: 1.5em;
+    margin-left: 0;
+    margin-right: 0;
+    font-style: italic;
+    border-left: solid 5px hsl(0, 0%, 80%);
+  }

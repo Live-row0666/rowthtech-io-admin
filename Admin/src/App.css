@@ -1,0 +1,42 @@
+/* src/App.css */
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  /* overflow: hidden; */
+}
+
+.container-fluid {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  flex: 1;
+  display: flex;
+}
+
+.col-2 {
+  background-color: #f8f9fa; /* Optional: Add background color for Sidebar */
+  height: 100%;
+  overflow-y: auto; /* Scroll if content is too long */
+}
+
+.col-10,
+.col-12 {
+  padding: 20px;
+  overflow-y: auto; /* Scroll if content is too long */
+}
+Form.Label {
+  font-size: 12px !important;
+}
+.Navbar {
+  height: 100px !important;
+}
+.button-preview {
+  background-color: #ff9827;
+}
+.bold-text {
+  font-weight: 700 !important;
+}

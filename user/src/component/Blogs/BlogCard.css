@@ -1,0 +1,321 @@
+/* Classic Blog Card Styles */
+.classic-blog-card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.classic-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 23, 68, 0.978);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+.classic-blog-card:hover .classic-card-overlay {
+  opacity: 1;
+}
+
+.overlay-content {
+  text-align: center;
+  padding: 1rem;
+  max-width: 90%;
+}
+
+.overlay-content h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.overlay-content p {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .classic-blog-card {
+    height: 180px !important;
+  }
+}
+
+.readMore {
+  color: orange;
+}
+
+.html-text p {
+  margin-bottom: 0rem !important;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+/* Featured Card Responsive */
+.blog-card-shadow .card-title {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.blog-card-shadow .html-text {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+
+/* Modern Card Styles */
+.modern-article-card .card-title {
+  font-size: 1.1rem;
+  line-height: 1.3;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .blog-card-shadow .card-title {
+    font-size: 1.1rem;
+    -webkit-line-clamp: 2;
+  }
+
+  .blog-card-shadow .html-text {
+    font-size: 0.85rem;
+    -webkit-line-clamp: 3;
+  }
+}
+
+/* Desktop styles - no height restrictions */
+.classic-blog-card .card-title {
+  height: auto !important;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+.image-container {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.image-inner {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.5s ease;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+/* Zoom on hover */
+.image-container:hover .image-inner {
+  transform: scale(1.1); /* Adjust scale as needed */
+    border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  
+}
+.image-container{
+     border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  cursor: pointer;
+  
+}
+.image-inner2 {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.5s ease;
+  border-top-left-radius: 20px;
+border-bottom-left-radius: 20px;
+}
+
+/* Zoom on hover */
+.image-container2:hover .image-inner2 {
+  transform: scale(1.1); /* Adjust scale as needed */
+    border-top-left-radius: 20px;
+border-bottom-left-radius: 20px;
+  
+}
+.image-container2{
+     border-top-left-radius: 20px;
+border-bottom-left-radius: 20px;
+cursor: pointer;
+  
+}
+.text-orange{
+  color: #060E41
+}
+.blog-card-hover {
+  cursor: pointer !important;
+}
+
+.blog-card-hover * {
+  cursor: pointer !important;
+}
+
+
+@media (max-width: 992px) {
+  .classic-blog-card {
+    height: 180px !important;
+  }
+
+  .classic-blog-card .card-title {
+    font-size: 0.95rem !important;
+    height: auto !important;
+  }
+
+  .html-text p {
+    font-size: 0.8rem;
+    -webkit-line-clamp: 2;
+  }
+
+  .blog-card-shadow .card-title {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .classic-blog-card {
+    height: 200px !important;
+  }
+
+  .classic-blog-card .row {
+    height: 100%;
+  }
+
+  .classic-blog-card .col-md-4 {
+    flex: 0 0 35% !important;
+    max-width: 35% !important;
+  }
+
+  .classic-blog-card .col-md-8 {
+    flex: 0 0 65% !important;
+    max-width: 65% !important;
+  }
+
+  .classic-blog-card .card-title {
+    font-size: 0.9rem !important;
+    height: auto !important;
+    line-height: 1.2;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .classic-blog-card .card-body {
+    padding: 0.75rem !important;
+  }
+
+  .html-text p {
+    font-size: 0.75rem;
+    -webkit-line-clamp: 2;
+  }
+
+  .readMore {
+    font-size: 0.8rem !important;
+  }
+
+  .blog-card-shadow .card-title {
+    font-size: 1rem;
+  }
+
+  .blog-card-shadow .html-text {
+    font-size: 0.8rem;
+    -webkit-line-clamp: 3;
+  }
+}
+
+@media (max-width: 576px) {
+  .classic-blog-card {
+    height: 180px !important;
+  }
+
+  .classic-blog-card .col-md-4 {
+    flex: 0 0 40% !important;
+    max-width: 40% !important;
+  }
+
+  .classic-blog-card .col-md-8 {
+    flex: 0 0 60% !important;
+    max-width: 60% !important;
+  }
+
+  .classic-blog-card .card-title {
+    font-size: 0.85rem !important;
+    height: auto !important;
+    line-height: 1.2;
+    margin-bottom: 0.4rem !important;
+  }
+
+  .html-text p {
+    font-size: 0.7rem;
+    -webkit-line-clamp: 2;
+  }
+
+  .readMore {
+    font-size: 0.75rem !important;
+  }
+
+  .modern-article-card .card-title {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .classic-blog-card {
+    height: 160px !important;
+  }
+
+  .classic-blog-card .col-md-4 {
+    flex: 0 0 45% !important;
+    max-width: 45% !important;
+  }
+
+  .classic-blog-card .col-md-8 {
+    flex: 0 0 55% !important;
+    max-width: 55% !important;
+  }
+
+  .classic-blog-card .card-title {
+    font-size: 0.8rem !important;
+    height: auto !important;
+    line-height: 1.1;
+    margin-bottom: 0.3rem !important;
+  }
+
+  .classic-blog-card .card-body {
+    padding: 0.5rem !important;
+  }
+
+  .html-text p {
+    font-size: 0.65rem;
+    -webkit-line-clamp: 2;
+  }
+
+  .readMore {
+    font-size: 0.7rem !important;
+  }
+}

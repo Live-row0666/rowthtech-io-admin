@@ -1,0 +1,15 @@
+name: rowthtechio-admin
+
+services:
+  rowthtechio-admin:
+    image: rowthtechio-admin
+    build:
+      context: ./
+      dockerfile: Dockerfile
+      args:
+        REACT_APP_API_URL: http://103.185.212.135:9081/api/
+    ports:
+      - 9082:80
+    container_name: rowthtechio-admin
+    env_file:
+      - .env.staging

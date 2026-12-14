@@ -1,0 +1,15 @@
+name: rowthtechio-admin
+
+services:
+  rowthtechio-admin-live:
+    image: rowthtechio-admin-live
+    build:
+      context: ./
+      dockerfile: Dockerfile.production
+      args:
+        REACT_APP_API_URL: https://www.rowthtech.com/api/
+    ports:
+      - 9885:80
+    container_name: rowthtechio-admin-live
+    env_file:
+      - .env.production

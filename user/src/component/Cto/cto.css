@@ -1,0 +1,190 @@
+
+  .caas-section {
+    background-color: #323e4a;
+    border-top-left-radius: 80px;
+  }
+  .office-img {
+    width: 100%;
+    margin-left: 0;
+}
+  .caas-icon {
+    background: gray;
+    width: 115px;
+    padding: 10px;
+    height: 45px;
+    border-radius: 11px;
+  }
+.cto_banner{
+  background-image: url("../../Assets/banner1.webp");
+  background-size: cover;
+  background-position: center;
+}
+.cto_banner2{
+  background-image: url("../../Assets/bannercto.webp");
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    height: 15rem;
+}
+.card-cover:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    background-color: white;
+  }
+.howtocto{
+  background-image: url("../../Assets/howtocto.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 430px;
+  display: flex;
+  align-items: center;
+
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 768px) {
+  .custom-mask img {
+    max-width: 80%;
+  }
+  .Man {
+    height: 364px!important;
+}
+.add_font_here{
+  font-size: 11px!important;
+  line-height: 12px!important;
+}
+.box1 {
+  transform: translate(4.5rem, 115px)!important;
+}
+.box2 {
+  transform: translate(-6rem, 20rem)!important;
+}
+.banner-subtitle_about {
+  font-size: 14px!important;
+  line-height: 18px!important;
+}
+.banner-title_about {
+  font-size: 26px!important;
+  line-height: 36px!important;
+}
+.Men2 {
+  height: auto!important;
+}
+.add_font_head_card_about {
+  font-size: 30px!important;
+  line-height: 40px!important;
+}
+.add_font_heading_benfits {
+  font-size: 16px!important;
+  line-height: 22px!important;
+}
+.office-img {
+  height: auto!important;
+}
+.position-responsive {
+  position: absolute!important; /* default for mobile */
+}
+.add_orange_Color{
+  font-size: 16px;
+  line-height: 20px;
+}
+.howtocto{
+  height: auto;
+}
+.add_font_big{
+  font-size: 30px!important;
+}
+}
+.add_font_big{
+  font-size: 60px;
+}
+.text_orange{
+  color: #F9A004;
+ }
+ .add_font_head_card_about {
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 600;
+}
+.add_orange_Color {
+  font-size: 22px;
+  line-height: 28px;
+  color: #F9A004;
+  font-weight: 400;
+}
+.banner-title_about {
+  font-size: 45px;
+  line-height: 55px;
+}
+.font_color {
+  color: #060E41;
+}
+.banner-subtitle_about {
+  font-size: 16px;
+  line-height: 22px;
+}
+.box2 {
+  transform: translate(-14rem, 27rem);
+}
+.Men2 {
+  max-width: 100%;
+  height: 490px;
+}
+.Man{
+  height:550px;
+}
+.box1 {
+  transform: translate(12rem, 187px);
+}
+.add_font_heading_benfits{
+  font-size: 22px;
+  line-height: 28px;
+}
+.add_font_here{
+  font-size: 24px;
+  line-height: 28px;
+}
+.position-responsive {
+  position: relative; /* default for mobile */
+}
+.third_section_about {
+  border-top-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+}
+.add_bg_dark_color{
+  background-color: #323E4A;
+ }
+ .rounded-top-right {
+  border-top-left-radius: 80px;
+}
+@media only screen and (min-width: 1200px) and (max-width: 1700px) {
+.Man {
+  margin-right: 3rem!important;
+}
+.box1 {
+  transform: translate(7.5rem, 187px)!important;
+}
+.box2 {
+  transform: translate(-18rem, 27rem)!important;
+}
+}
+.slick-dots li.slick-active div {
+  background: #494ea4 !important; /* Your theme color */
+  width: 12px !important;
+  height: 12px !important;
+}
+.slick-dots {
+  bottom: -25px !important; /* adjust as needed */
+}
+.carousel-indicators .active{
+  background-color: #494ea4 !important;
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1025px) {
+  .cto_banner2 {
+    height: 20rem;
+}
+}

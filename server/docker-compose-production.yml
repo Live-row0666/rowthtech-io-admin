@@ -1,0 +1,15 @@
+name: rowthtechio-admin
+
+services:
+  rowthtechio-admin-server-live:
+    image: rowthtechio-admin-server-live
+    build:
+      context: ./
+      dockerfile: Dockerfile.production
+    ports:
+      - 9883:9883
+    container_name: rowthtechio-admin-server-live
+    environment:
+      PORT: "9883"
+    env_file:
+      - .env.production

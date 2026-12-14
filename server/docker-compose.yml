@@ -1,0 +1,15 @@
+name: rowthtechio-admin
+
+services:
+  rowthtechio-admin-server:
+    image: rowthtechio-admin-server
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    ports:
+      - 9081:9081
+    container_name: rowthtechio-admin-server
+    environment:
+      PORT: "9081"
+    env_file:
+      - .env.staging

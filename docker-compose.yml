@@ -1,0 +1,64 @@
+name: rowthtechio-admin
+
+services:
+  rowthtechio-admin-server-live:
+    image: rowthtechio-admin-server-live
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: rowthtechio-admin-server-live
+    ports:
+      - "9883:9883"
+    env_file:
+      - .env.production
+    environment:
+      - NODE_ENV=production
+      - PORT=9883
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9883/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - rowthtechio-admin-network
+
+  rowthtechio-admin-live:
+    image: rowthtechio-admin-live
+    build:
+      context: ./Admin
+      dockerfile: Dockerfile
+      args:
+        REACT_APP_API_URL: ${REACT_APP_API_URL:-https://www.rowthtech.com/api/}
+    container_name: rowthtechio-admin-live
+    ports:
+      - "9885:80"
+    env_file:
+      - .env.production
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:80/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    depends_on:
+      rowthtechio-admin-server-live:
+        condition: service_healthy
+    networks:
+      - rowthtechio-admin-network
+
+networks:
+  rowthtechio-admin-network:
+    driver: bridge

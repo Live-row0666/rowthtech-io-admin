@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+/* LEFT */
+.login-left {
+  width: 45%;
+  background: #ffffff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 450px;
+
+  padding: 50px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.08);
+
+  border-top: 5px solid #f9a004;
+}
+
+.login-logo {
+  width: 180px;
+  display: block;
+  margin: auto;
+}
+
+.login-title {
+  text-align: center;
+
+  margin-top: 30px;
+  margin-bottom: 40px;
+
+  color: #222;
+
+  font-size: 28px;
+
+  font-weight: 700;
+}
+
+.manual__login--form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.input-group {
+  width: 100%;
+}
+
+.input-group label {
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #555;
+}
+
+.manual__login--form input {
+  width: 100%;
+
+  height: 55px;
+
+  padding: 0 18px;
+
+  border-radius: 12px;
+
+  border: 2px solid #ececec;
+
+  background: #fafafa;
+
+  transition: 0.3s;
+}
+
+.manual__login--form input:focus {
+  border-color: #f9a004;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 4px rgba(249, 160, 4, 0.15);
+}
+
+.manual__login--form input::placeholder {
+  color: #999;
+}
+
+.btn--manual {
+  height: 56px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #f9a004 !important;
+
+  color: white;
+
+  font-size: 17px;
+
+  font-weight: 600;
+
+  transition: .3s;
+}
+
+.btn--manual:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px rgba(249, 160, 4, 0.35);
+}
+
+.error {
+  color: red;
+
+  font-size: 13px;
+
+  margin-top: 8px;
+}
+
+/* RIGHT */
+.login-right {
+  width: 55%;
+
+  background:
+    linear-gradient(
+      rgba(249, 160, 4, 0.18),
+      rgba(249, 160, 4, 0.18)
+    ),
+    url("../Assets/tellecallerbgimg.webp");
+
+  background-size: cover;
+
+  background-position: center;
+
+  position: relative;
+}
+
+.login-right::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      transparent,
+      rgba(249, 160, 4, 0.15)
+    );
+}
+
+/* MOBILE */
+@media (max-width: 992px) {
+  .login-page {
+    flex-direction: column;
+  }
+
+  .login-left,
+  .login-right {
+    width: 100%;
+  }
+
+  .login-right {
+    height: 250px;
+    order: -1;
+  }
+
+  .login-card {
+    padding: 35px;
+    margin-top: -80px;
+  }
+}
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 55px;
+}
+
+.password-toggle {
+  position: absolute;
+
+  right: 15px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  border: none;
+
+  background: transparent;
+
+  color: #f9a004;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  display: flex;
+  align-items: center;
+}
+
+.password-toggle:hover {
+  color: #d88900;
+}

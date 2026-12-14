@@ -1,0 +1,33 @@
+name: Rowthtech CI
+
+on:
+  push:
+    branches: ["staging-v1"]
+
+jobs:
+  build:
+    runs-on: self-hosted
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Copy user .env file from backup
+        run: |
+          cp /var/www/env-backups/.env.rowthtech /var/www/rtl-runner/_work/rowthtech_react/rowthtech_react/user/.env
+          echo ".env file copied from backup."
+
+      - name: Copy admin .env file from backup
+        run: |
+          cp /var/www/env-backups/.env.rowthtech /var/www/rtl-runner/_work/rowthtech_react/rowthtech_react/Admin/.env
+          echo ".env file copied from backup."
+
+      - name: Build the Docker image server
+        run: |
+          cd server
+          run: docker-compose -f docker-compose.yml up -d --build
+      
+      - name: Build the Docker image admin
+        run: |
+          cd ../Admin
+          run: docker-compose -f docker-compose.yml up -d --build
+          

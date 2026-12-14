@@ -1,0 +1,278 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+html,
+body,
+#root,
+.app {
+  height: 100%;
+  width: 100%;
+  font-family: "Inter", "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+body {
+  font-family: "Inter", "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: white;
+}
+
+::-webkit-scrollbar-thumb {
+  background: white;
+}
+
+::-webkit-scrollbar-track:hover {
+  background: linear-gradient(135deg, #14add6 0%, #384295 100%);
+}
+.css-zdie7i-MuiListItemIcon-root {
+  color: white !important;
+}
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.main-btn {
+  border-radius: 5px;
+  padding: 10px;
+  color: grey;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1) !important;
+  border: none;
+  background: white; /* Set initial background as transparent */
+  transition: background-color 0.3s; /* Add transition for smooth color change */
+}
+.submit-btn {
+  background: linear-gradient(to bottom, #2185be 10%, #3059a3 100%);
+  color: white;
+  padding: 12px;
+  border: none;
+  width: 10%;
+  height: 30%;
+  border-radius: 8px;
+}
+.prev-btn {
+  background: white;
+  color: black;
+  padding: 12px;
+  border: 1px solid black;
+  width: 10%;
+  height: 30%;
+  border-radius: 8px;
+}
+.prev-btn:hover {
+  color: white;
+  background: linear-gradient(to bottom, #2185be 0%, #3059a3 100%);
+  border: none;
+}
+
+.main-btn:focus,
+.main-btn:active {
+  background: linear-gradient(to bottom, #2185be 0%, #3059a3 100%);
+  color: white;
+  border-radius: 8px;
+}
+label {
+  font-size: 14px;
+}
+input::placeholder {
+  font-size: 14.5px;
+  color: #c2c2c2 !important;
+}
+.font-branch {
+  font-size: 14.2px;
+}
+.switch-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100px;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.switch-container.active .switch-toggle {
+  order: -1;
+}
+
+/* other information */
+.card-type {
+  background: linear-gradient(to bottom, #2185be 0%, #3059a3 100%) !important;
+  border-radius: 6px 6px 0px 0px;
+  overflow: hidden;
+}
+.card-types {
+  background: linear-gradient(to bottom, #2185be 0%, #3059a3 100%) !important;
+}
+.font_3 {
+  font-size: 14.5px;
+}
+.last-main {
+  border-radius: 9px 9px 0pc 0px !important;
+  overflow: hidden !important;
+}
+.card-boxes {
+  height: 262px !important;
+  border-radius: 9px;
+  /* overflow: hidden; */
+}
+
+.license-button {
+  background: linear-gradient(to bottom, #2185be 0%, #3059a3 100%) !important;
+  color: white;
+}
+.main-header_heading {
+  font-size: 10px;
+  color: lightgray;
+}
+/* roles */
+.new_label {
+  font-size: 14px !important;
+  color: lightgrey !important;
+  font-size: 400;
+}
+.save-btn {
+  background: linear-gradient(to bottom, #2185be 0%, #3059a3 100%) !important;
+  color: white;
+}
+/* teams btn active and inactive */
+.bg_green {
+  background-color: #d9ffcf;
+  color: green;
+  font-size: 14px;
+}
+.bg_red {
+  background-color: #ffcccc;
+  color: red;
+  font-size: 14px;
+}
+.add_up_down_size {
+  font-size: 10px;
+  height: 8px;
+}
+.back-btn {
+  color: #2678b6;
+}
+.new-btn-other {
+  font-size: 15px !important;
+}
+.programs-border {
+  border-right: 2px solid lightgray !important;
+}
+.heading-program {
+  background: #2185be;
+}
+.scrollable-container {
+  max-height: 400px; /* Adjust the height as needed */
+  overflow-y: auto;
+}
+
+.main_heading h2,
+.main_heading h3,
+.main_heading h4 {
+  font-size: 1.2rem;
+  text-align: justify;
+  padding: 0 24px 0 0;
+}
+
+.content_main p,
+.content_main h2,
+.content_main h3,
+.content_main h4 {
+  font-size: 0.9rem;
+  text-align: justify;
+  padding: 0 24px 0 0;
+}
+
+.truncate div {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 200px; /* Adjust the width as needed */
+  border: 1px solid #ccc; /* Optional: for better visualization */
+}
+.read_more {
+  cursor: pointer;
+  list-style: none;
+  text-decoration: none !important;
+  color: black;
+}
+.read_more:hover {
+  color: rgb(249, 160, 4);
+}
+
+.backgroundColor {
+  background-color: #f9a004;
+}
+.color_ {
+  color: #f9a004;
+}
+
+.hover_buttons:hover {
+  color: #f9a004 !important;
+  cursor: pointer;
+}
+.border_shadow {
+  border-bottom: 1px solid #eaeaea;
+  cursor: pointer;
+}
+
+.priview_btn:hover {
+  font-weight: 900;
+}
+
+.featured-article .for_images img {
+  max-width: 100% !important;
+}
+.cursor_pointer {
+  cursor: pointer !important;
+}
+.custom-tooltip {
+  max-width: 200px;
+  white-space: pre-line;
+  position: absolute !important;
+}
+.form-check-input:checked {
+  background-color: rgb(249, 160, 4) !important;
+  border-color: rgb(249, 160, 4) !important;
+}
+.customColor {
+  background-color: rgb(249, 160, 4) !important;
+}
+
+.scroll-container {
+  overflow-y: auto;
+}
+.scroll-container {
+  overflow-y: scroll;
+  /* Allow scrolling */
+  -ms-overflow-style: none;
+  /* Hide scrollbar for Internet Explorer and Edge */
+  scrollbar-width: none;
+  /* Hide scrollbar for Firefox */
+}
+
+/* .custom-tooltip {
+  max-width: 250px;
+  white-space: normal;
+  word-wrap: break-word;
+} */
+
+/* .table-scroll-tbody tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+.table thead,
+.table-scroll-tbody {
+  width: 100%;
+  display: table;
+  table-layout: fixed;
+} */

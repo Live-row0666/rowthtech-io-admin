@@ -1,0 +1,80 @@
+/* Custom Modal Styles */
+.custom-modal {
+  width: 400px;
+  max-width: 90%;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  margin: 2rem auto;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.custom-modal-header {
+  background: #ffffff;
+  border-bottom: 2px solid #e9ecef;
+  padding: 1.5rem;
+  border-radius: 16px 16px 0 0;
+}
+
+.custom-modal-title {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.custom-modal-body {
+  padding: 2.5rem;
+  background: #ffffff;
+  border-radius: 0 0 16px 16px;
+}
+
+.custom-modal-body h4 {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.success-message {
+  color: #28a745;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.follow-up-message {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.custom-modal .btn-close {
+  opacity: 0.7;
+  transition: all 0.2s ease;
+  padding: 8px;
+  border-radius: 50%;
+  background: #f8f9fa;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-modal .btn-close:hover {
+  opacity: 1;
+  background: #f1f2f3;
+  transform: scale(1.1);
+}
+
+/* Add Animate.css for animations */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css");
+
+/* Add Font Awesome CSS */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css");
